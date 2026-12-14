@@ -7,7 +7,8 @@
 <meta name="description" content="Feuille, croissanterie artisanale : croissants pur beurre, pistache, amande, chocolat noisette. Feuilletés à la main, cuits chaque matin.">
 <meta name="theme-color" content="#F5ECDD">
 <link rel="preload" href="fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="img/pistache.webp" as="image">
+<link rel="preload" href="fonts/fraunces-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/p-top.webp" as="image">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,24 +17,75 @@
 <header class="top">
   <a class="logo" href="#" aria-label="Feuille, retour en haut">Feuille<span>croissanterie</span></a>
   <nav class="nav" aria-label="Sections">
-    <a href="#coeur">Le feuilletage</a>
-    <a href="#vitrine">La vitrine</a>
-    <a href="#venir">Nous trouver</a>
+    <a href="#coeur">Feuilletage</a><span>/</span>
+    <a href="#vitrine">Vitrine</a><span>/</span>
+    <a href="#venir">Fournil</a>
   </nav>
-  <p class="open"><i></i>Ouvert · 7h — 19h</p>
+  <div class="top-r">
+    <p class="open"><i></i>Ouvert · 7h — 19h</p>
+    <a class="btn btn-head" href="#venir">Commander</a>
+  </div>
 </header>
 
 <main>
-  <!-- 1. Accueil -->
-  <section class="hero" aria-label="Accueil">
-    <h1 class="hero-word" data-split>Croissant</h1>
-    <div class="hero-img">
-      <img src="img/pistache.webp" alt="Croissant à la pistache et croissant coupé en deux, garni de crème de pistache" width="601" height="685">
+  <!-- 1. Accueil : le croissant reste à l'écran et se compose pendant que les couleurs défilent -->
+  <section class="story" aria-label="Accueil">
+    <div class="stage" aria-hidden="true">
+      <div class="stage-sticky">
+        <div class="prod">
+          <div class="prod-in">
+            <span class="prod-shadow"></span>
+            <img class="l l-crumbsL" src="img/p-crumbsL.webp" alt="" width="601" height="685">
+            <img class="l l-crumbsR" src="img/p-crumbsR.webp" alt="" width="601" height="685">
+            <img class="l l-halves" src="img/p-halves.webp" alt="" width="601" height="685">
+            <img class="l l-top" src="img/p-top.webp" alt="" width="601" height="685">
+          </div>
+          <svg class="ring" viewBox="0 0 200 200">
+            <defs><path id="ringPath" d="M100,100 m-88,0 a88,88 0 1,1 176,0 a88,88 0 1,1 -176,0"/></defs>
+            <text><textPath href="#ringPath">FEUILLETÉ À LA MAIN ✦ CUIT CHAQUE MATIN ✦ PUR BEURRE ✦ PISTACHE DE SICILE ✦</textPath></text>
+          </svg>
+        </div>
+        <div class="dots"><i class="on"></i><i></i><i></i><i></i></div>
+        <button class="next" type="button" tabindex="-1">→</button>
+      </div>
     </div>
-    <a class="pill hero-pill" href="#vitrine" data-magnet>Voir la vitrine</a>
-    <p class="hero-left">Pur beurre · Levain naturel<br>27 couches · 72 h de patience</p>
-    <p class="hero-right">Feuilleté à la main,<br><em>cuit chaque matin.</em></p>
-    <p class="hero-scroll" aria-hidden="true">(défiler)</p>
+
+    <div class="step s-creme">
+      <div class="step-text">
+        <p class="eyebrow">Feuille · Édition du matin</p>
+        <h1 class="big"><span>Fait pour</span><span>craquer.</span></h1>
+        <p class="step-p">27 couches de pâte et de beurre, pliées à la main avant le lever du jour.</p>
+        <a class="btn" href="#coeur" data-magnet>Découvrir</a>
+      </div>
+    </div>
+    <div class="step s-brun">
+      <div class="step-text">
+        <p class="eyebrow">(02) — À l'intérieur</p>
+        <h2 class="big"><span>Cœur</span><span>pistache.</span></h2>
+        <p class="step-p">On l'ouvre, et la crème de pistache de Sicile se montre.</p>
+        <a class="btn btn-line" href="#vitrine" data-magnet>Voir la vitrine</a>
+      </div>
+    </div>
+    <div class="step s-caramel">
+      <div class="step-text">
+        <p class="eyebrow">(03) — Le dessus</p>
+        <h2 class="big"><span>Éclats</span><span>torréfiés.</span></h2>
+        <p class="step-p">Pistaches concassées, amandes effilées, une pluie de sucre glace.</p>
+        <a class="btn btn-line" href="#vitrine" data-magnet>Le détail</a>
+      </div>
+    </div>
+    <div class="step s-final">
+      <div class="final-band">
+        <p class="final-band-t">Une bouchée. Tout craque.</p>
+        <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,0 H1440 V40 C1180,40 1120,118 860,112 C600,106 520,30 300,34 C160,37 80,70 0,96 Z"/></svg>
+      </div>
+      <div class="step-text">
+        <p class="eyebrow">(04) — Le signature</p>
+        <h2 class="big"><span>Impossible</span><span>à oublier.</span></h2>
+        <p class="step-p">Croissant pistache, 4,20 €. Sorti du four à 7 h, parti avant 10 h.</p>
+        <a class="btn" href="#venir" data-magnet>Le réserver</a>
+      </div>
+    </div>
   </section>
 
   <!-- 2. Manifeste -->
